@@ -7,6 +7,8 @@ I'm interested in math, competitive programming, systems programming and AI.
 
 <img src="https://projecteuler.net/profile/cmplx-xyttmt.png"/>
 
+Personal site: https://cmplx-xyttmt.github.io/
+
 #### 📫 How to reach me:
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/owomugisha-isaac-32807912a/)
