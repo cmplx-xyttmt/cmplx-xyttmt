@@ -3,14 +3,7 @@
 
 I'm a software developer from Uganda.
 
-I'm interested in math, competitive programming, systems programming and AI and ML.
-
-I'm currently working at [Sunbird AI](https://github.com/SunbirdAI) where I build data collection apps and pipelines, deploy ML models and create ML powered apps and demos.
-
-#### 👨🏿‍💻 Competitive Programming profiles:
-
-[![Codeforces](https://badges.joonhyung.xyz/codeforces/cmplx-xyttmt.svg)](https://codeforces.com/profile/cmplx-xyttmt)
-[![AtCoder](https://badges.joonhyung.xyz/atcoder/cmplxXyttmt.svg)](https://atcoder.jp/users/cmplxXyttmt)
+I'm interested in math, competitive programming, systems programming and AI.
 
 <img src="https://projecteuler.net/profile/cmplx-xyttmt.png"/>
 
